@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Age Calculator</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="calculator-container">
+
+        <section class="calculator-card">
+
+            <h1>Age Calculator</h1>
+
+            <p class="description">
+                Find out your exact age in years, months and days.
+            </p>
+
+            <div class="input-section">
+
+                <label for="dob">Enter Your Date of Birth</label>
+
+                <input type="date" id="dob">
+
+            </div>
+
+            <div class="button-group">
+
+                <button onclick="calculateAge()">
+                    Calculate Age
+                </button>
+
+                <button class="reset-btn" onclick="resetAge()">
+                    Reset
+                </button>
+
+            </div>
+
+            <section class="result-section">
+
+                <h2>Your Age</h2>
+
+                <div class="result-box" id="result">
+                    <p>Your age will appear here</p>
+                </div>
+
+            </section>
+
+        </section>
+
+        <footer>
+            <p>© 2026 Age Calculator | Created by Me</p>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
